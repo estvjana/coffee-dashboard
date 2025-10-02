@@ -1,0 +1,76 @@
+{
+  "products": [
+    {
+      "id": "https://alicejulescoffee.com/product/alice-jules-gift-card/",
+      "title": "Alice Jules Gift Card",
+      "description": null,
+      "price": "$ 5.00 – $ 50.00",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/alices-house-brew-2/",
+      "title": "Alice’s House Brew",
+      "description": null,
+      "price": "$ 11.99 – $ 39.98",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/alices-house-brew/",
+      "title": "Alice’s House Brew Decaf",
+      "description": null,
+      "price": "$ 12.99 – $ 20.99",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/blueberry-cinnamon-crumble/",
+      "title": "Blueberry Cinnamon Crumble",
+      "description": null,
+      "price": "$ 11.99 – $ 19.99",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/blueberry-cinnamon-crumble-decaf/",
+      "title": "Blueberry Cinnamon Crumble Decaf",
+      "description": null,
+      "price": "$ 12.99 – $ 20.99",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/captain-jacks-java/",
+      "title": "Captain Jack’s Java",
+      "description": null,
+      "price": "$ 11.99 – $ 19.99",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/captain-jacks-java-decaf/",
+      "title": "Captain Jack’s Java Decaf",
+      "description": null,
+      "price": "$ 12.99 – $ 20.99",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    },
+    {
+      "id": "https://alicejulescoffee.com/product/costa-rican/",
+      "title": "Costa Rican",
+      "description": null,
+      "price": "$ 11.99 – $ 19.99",
+      "brand": "Alice Jules Coffee",
+      "source_url": "https://alicejulescoffee.com/shop/",
+      "extracted_at": "2023-10-11T00:00:00Z"
+    }
+  ]
+}

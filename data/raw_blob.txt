@@ -1,0 +1,98 @@
+[
+  {
+    "title": "Alice Jules Gift Card",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/alice-jules-gift-cards-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/alice-jules-gift-card/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 5.00 – $ 50.00",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Alice’s House Brew",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/alices-house-brew-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/alices-house-brew-2/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 11.99 – $ 39.98",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Alice’s House Brew Decaf",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/alices-house-brew-1-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/alices-house-brew/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 12.99 – $ 20.99",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Blueberry Cinnamon Crumble",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/blueberry-cinnamon-crumble-coffee-1-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/blueberry-cinnamon-crumble/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 11.99 – $ 19.99",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Blueberry Cinnamon Crumble Decaf",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/blueberry-cinnamon-crumble-coffee-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/blueberry-cinnamon-crumble-decaf/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 12.99 – $ 20.99",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Captain Jack’s Java",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/captain-jacks-java-coffee-1-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/captain-jacks-java/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 11.99 – $ 19.99",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Captain Jack’s Java Decaf",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/captain-jacks-java-coffee-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/captain-jacks-java-decaf/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 12.99 – $ 20.99",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  },
+  {
+    "title": "Costa Rican",
+    "description": null,
+    "image_url": "https://alicejulescoffee.com/wp-content/uploads/2020/12/costa-rican-tarrazu-300x300.jpg",
+    "product_url": "https://alicejulescoffee.com/product/costa-rican/",
+    "sku": null,
+    "brand": "Alice Jules Coffee",
+    "price": "$ 11.99 – $ 19.99",
+    "priceCurrency": "USD",
+    "availability": null,
+    "source": "https://alicejulescoffee.com/shop/"
+  }
+]

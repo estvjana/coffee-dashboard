@@ -1,0 +1,12 @@
+# Alice Jules Coffee — Streamlit + Supabase + Modal
+
+A mini data pipeline:
+1) **Collector** scrapes Alice Jules Coffee products and writes `data/raw_blob.txt`.
+2) **LLM Structurer** converts raw blob → clean JSON (`data/structured.json`).
+3) **Loader** upserts into Supabase table `products`.
+4) **Streamlit UI** visualizes products (deployed on Modal).
+
+## Live Demo
+Modal web endpoint: https://estvjana--coffee-dashboard-run.modal.run
+
+> If the link is cold-starting, give it a moment.

@@ -1,0 +1,82 @@
+
+Report — Alice Jules Coffee Products Dashboard
+
+What I Did
+-----------
+
+I built a small end-to-end data pipeline and dashboard for the website Alice Jules Coffee.
+
+- Automated Workflow: Collects, cleans, structures, stores, and visualizes product data.
+- LLM-powered structuring for consistent schema.
+- Supabase used as database storage.
+- Streamlit dashboard deployed on Modal for visualization.
+
+
+How I Did It
+------------
+
+Collector (Scraper)
+- Fetched HTML and JSON-LD data from the Alice Jules Coffee shop page.
+- Saved the raw output into data/raw_blob.txt.
+
+Structurer (LLM step)
+- Prompted an LLM to transform messy product information into valid JSON that follows a strict schema.
+- Output saved in data/structured.json.
+
+Loader (Supabase)
+- Inserted/upserted rows into a Postgres table called products.
+- Added timestamps (extracted_at, updated_at) to track freshness.
+
+Dashboard (Streamlit on Modal)
+- Displays product table, brand counts, and an interactive histogram of minimum prices.
+- Hosted via modal_app.py → deployed on Modal.
+- Live link: https://estvjana--coffee-dashboard-run.modal.run
+
+
+Structured Schema
+-----------------
+
+The schema enforced by the LLM:
+
+{
+  "id": "string (uuid or generated)",
+  "title": "string",
+  "description": "string",
+  "price": "string (raw, e.g. '$11.99 – $19.99')",
+  "brand": "string",
+  "source_url": "string",
+  "extracted_at": "ISO8601 datetime"
+}
+
+From this, I derived a numeric price_min column for visualization.
+
+
+Data Extracted
+-------------
+- Products: Title, brand, price, product URL.
+- Metadata: Extraction and update timestamps.
+- Derived field: price_min (numeric price used in charts).
+
+
+Why LLM Was a Good Fit
+-----------------------
+
+The raw site content included:
+- Inconsistent price formats ($11.99 – $20.99, $5.00, etc.).
+- Nested JSON-LD fragments and irregular HTML text.
+- Missing or optional fields.
+
+An LLM was a good fit because:
+- It can **interpret messy or incomplete product information** and restructure it into a clean, consistent schema.
+- It **adapts flexibly to irregular input** without needing custom parsing rules for every case.
+- It **removes irrelevant noise** while preserving essential product details.
+- It **guarantees structured JSON output** when prompted with a schema, making the data immediately usable in Supabase.
+- It **reduces development time**, since adding new fields or handling edge cases does not require rewriting complex parsing logic.
+- It **generalizes better for future scalability**, so the same pipeline could be applied to similar e-commerce websites with minimal adjustments.
+
+
+Prompt (Simplified)
+-------------------
+
+Convert the following product list into valid JSON matching this schema:
+{id, title, description, price, brand, source_url, extracted_at}.
